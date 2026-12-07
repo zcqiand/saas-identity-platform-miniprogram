@@ -33,6 +33,9 @@ fnTest 锚点挂 **M04.F03.I02**（refresh 入账属 `/oauth/token` 端点消费
 
 - `npx vitest run tests/corekit/session-store.test.ts` 全绿（含既有用例不回归）。
 - `python scripts/gate.py -p saas-identity-platform-miniprogram` L5 不报 M04.F03/F04 悬空。
+- **人工验收通过**（2026-10-20 刀4 收口：live 探针七步 200 过，9 活 ID 全 trace，
+  OAuth 三步流 + 菜单 CRUD/树 + I08 只读区 live 链路收口——家族档案 saas.md
+  在案记录；本句为 2026-12-07 GA 翻转批验收补记）。
 
 ## 3. 刀4 T1 镜像登记⑥（2026-10-20，ADR-0042 mirror 免批通道）
 

@@ -36,6 +36,9 @@ M00.F01「租户维护」五子项（租户列表/创建/详情/更新/删除）
   （L5 不再报 M00 悬空）。
 - `npx vitest run` 全绿（T2 hook 11 条不回归）。
 - `npx taro build --type weapp` 通过。
+- **人工验收通过**（2026-10-20 刀3 收口：live 探针七步 200 过，32 活 ID 全 trace，
+  tenants/members/roles/租户应用/应用维护五页 live 链路收口——家族档案 saas.md
+  在案记录；本句为 2026-12-07 GA 翻转批验收补记）。
 
 ## 3. 刀3 T4 镜像登记②（2026-10-20，ADR-0042 mirror 免批通道）
 
