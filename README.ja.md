@@ -1,6 +1,6 @@
 # SaaS マルチテナント・マルチアプリ ID プラットフォーム ミニプログラム版
 
-[简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | 日本語
+[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | 日本語
 
 SaaS マルチテナント・マルチアプリ ID プラットフォームのミニプログラム版（`saas-identity-platform-miniprogram`）——システム位置づけの一文（未定）。
 
