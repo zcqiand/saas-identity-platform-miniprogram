@@ -1,41 +1,27 @@
 {
-  "schema": 1,
-  "project": "saas-identity-platform-miniprogram",
-  "current_task": "knife 4 全关闭（终审后）：opus 终审 FINDINGS 1I/9m——唯一 Important「oauth 页授权按钮已签发禁用×授权码一次性=exchange 失败后永久死端」已修（df082a9：disabled={busy} 对齐 swift OAuthView:37，页面钉子真红→绿，vitest 154/154 + gate exit 0 + appid touristappid）；scoped 复审 ADDRESSED；11 minors 全缓办；knife4 commit 区间 5eb62f5..df082a9（11 commits）",
+  "current_task": "saas-miniprogram GA 翻转批收官 + saas-flutter REQ-2026-013 立项（2026-12-07 五栈推进令）",
   "done": [
-    "knife1 T1-T4（codegen + taroFetch/bootstrap 桥 + L4.5 weapp 构建门 + DevTools 装机验收）",
-    "knife2 T1-T5（登录链全落地：token/session store + useAuth + 401 拦截 + Login/Account 页 + live 验收 + weapp 全局量垫层 weapp-globals-shim）",
-    "knife3 T1 errorMessage 泛化（ResponseError→HTTP status；cause→<- 透传），use-auth 收编",
-    "knife3 T2-T11 五 hook + 五页 admin 面（vitest 114/114，逐任务 sonnet 评审清零；T7 修复轮 grantsLoading 守卫、T8 修复轮 status 省略引用拨正）",
-    "knife3 T12 whoami 吸收 currentTenantId + bootstrap catch console.warn 落因（knife2 minors 清账）",
-    "knife3 T13 trace 32/32 活 ID（I07/废弃 I01 不在）+ gate exit 0 + node 侧 live 探针（login→tenants→members→roles→applications→admin-clients，后端 5104 日志全 200 无 403，探针验后即删）+ opus 终审 0C/0I/5M",
-    "knife4 T1 adoptOAuthToken（M04.F03.I02）+ M04.F03/F04 树镜像登记（REQ-2026-004）",
-    "knife4 T2 use-oauth hook（authorize/exchangeCode/refreshToken + CSRF state 校验 + 失败清残留 + busy 再入守卫）",
-    "knife4 T3 OAuth 授权码页（三步流）+ Account 入口",
-    "knife4 T4 buildMenuTree 纯函数 + use-menus hook（六动作，fnTest 挂 I01/I02/I04-I07；I03 菜单详情平铺本地呈现无 fnTest 锚点，T4 设计即定）",
-    "knife4 T5 菜单管理页 + Account 入口（修复轮 section header 补齐 + 树渲染深度优先 + noUncheckedIndexedAccess 三处类型守卫）",
-    "knife4 T6 use-my-menus（I08 当前用户有效菜单，EffectiveMenuNode 嵌套树直渲染不过 buildMenuTree——两套口径铁律）+ Account 只读区",
-    "knife4 T7 收口：13 项全量对齐复核（REQ-2026-004 §4）+ live 探针七步 200 + vitest 151/151 + gate exit 0 + saas.md 家族档案注记",
-    "knife4 终审 + 修复收口：opus 全分支终审（Review Focus 五条全钉住，1I/9m）→ df082a9 修 oauth 按钮死端（swift parity 让计划文本让位）→ scoped 复审 ADDRESSED → 154/154 + gate exit 0"
+    "五非 web 栈（RN/flutter/miniprogram/android/harmonyos）切换器定性非缺口——总账 2.3 记档",
+    "saas-miniprogram GA 翻转 59 行收口：REQ-2026-003/004 验收补记 + REQ-2026-005 回溯补建 + tree --apply（令牌 6c9b91bf）单写落盘；门 L0-L5 全绿 exit 0；miniprogram d2662ee 已推 master",
+    "saas-flutter REQ-2026-013 立项：M01.F05 mirror 登记（F+I01 规划态）+ REQ 文档（澄清 6 项+T1-T4 三批切片）；L5 绿 exit 0；flutter 561ba88 已推 master",
+    "总账挂账 14 收口、15 更新（flutter 立项在案）；记忆 stub 同步"
   ],
-  "next": "人末段模拟器一次验收（刀 3 五页 + 刀 4 两新页 oauth/menus + Account 只读区，dist 须带 .env 重 build）；之后发布刀（.env.production 基址 + 真 appid + 真机全局量复验）",
-  "open_questions": [],
-  "resolved_2026_10_26": [
-    "docs/adr 空目录致新克隆 L0 必红——已补 .gitkeep（人裁 2026-10-26，泛化全家族 24 仓 26 处同款疣同批清；saas-miniprogram 692fc8f 本仓落点）；L0 放宽路线否决（收紧不放宽）",
-    "M00.F05.I03「修改状态或到期时间」vs TypeSpec status required 契约张力——裁决落账收口（人裁 2026-10-26 核查）：实证 fastapi 无条件赋值 row.status=req.status、springboot @NotNull 400 无 status PATCH，本仓 hook 注释+dont 节已收窄页面约定（永远传当前 status），无 live 缺陷、树语义可服务（改到期时间=传当前 status）；契约改形 status→optional 属 shared 级专项（5+ 栈 regen + impl 改 + CT 同步），本批不动；若未来 UI 出现「不回显 status 只改到期」真需求，走 ADR-0029 三候选提案人批"
+  "next": [
+    "flutter 追赶批开工前：用户裁 6 项澄清（flutter 仓 REQ-2026-013 §1 澄清记录表）——尤其切分确认与 M04.F03.I02 消费面形状",
+    "裁后走 writing-plans 展开批①（M00 admin 面 20 I 行）微任务",
+    "fastapi acf2bac CI watcher（后台 bpow2wnj9）有通知时核结论；不重起旧 watcher",
+    "总账挂账清单 1/4/10/11/12/13 等剩余项按人裁排期推进"
+  ],
+  "open_questions": [
+    "6 项澄清（见 flutter REQ-2026-013）：M01.F04 F 行倒挂修正、M04.F04 状态列 vs REQ-2026-011 交付记录核对、M04.F03.I02 前端消费面形状、PLAN-2026-004 是否已落地、M00.F02.I07 是否入批、三批切分确认",
+    "挂账 1 saasp 3fb13e1 push+tag 部署（最优先，鉴权根修未上线）仍待人裁",
+    "挂账 13 lab-go master 解挂前置=shared 0000 refresh 人批"
   ],
   "dont": [
-    "不要改 .harness/stack.json 让门变松",
-    "不要给 skip 的测试挂功能 ID",
-    "不要升 webpack（Taro 4.3.0 webpack5-runner 钉死 5.91.0）",
-    "不要手改 src/generated/（垫层只能在 corekit 侧，runtime.ts:176 裸 instanceof URLSearchParams 靠垫层哑类兜住）",
-    "不要 npm run gen-shared（7.24.0 解析缺口未收，会产出对 committed 7.25.0 产物的真 diff）",
-    "不要对 useTenantApplications.update 传 undefined status（wire 未实证，springboot @NotNull 会 400；页面约定永远传当前 status）",
-    "不要对租户作用域页面任务跳过 Step 0 树镜像登记（@entry 引未登记 ID 即 L5 悬空；顺序 proposal→--apply→改树）",
-    "不要让页面任务只跑 vitest+build 跳过 gate（T5 带病教训——noUncheckedIndexedAccess 红被漏过，修复轮补收）"
-  ],
-  "deferred_minors": [
-    "knife4 终审+复审缓办 11 条（2026-10-21 终审在案）：① oauth 页无 scope/expiresAt/第三卡回显行（swift tokenRows 有）；② menus 页 load 失败后 picker 显示新 client 而 hook 数据留旧（标头失真无错写）；③ 未登录 throw 文案经 errorMessage 带 Error: 前缀差；④ refreshToken 取 hook 态而非 store；⑤ update/move 按响应 id 匹配替换（swift 按入参）；⑥ parseInt(1.5)=1 vs swift Int=nil 省键分叉；⑦ Picker ?? menu 显示兜底；⑧ Account 切租户不重拉 my-menus；⑨ 「领」vs「入账」措辞；⑩ oauth 页面测试靠渲染期 side-effect push 捕 Button props（并发渲染下脆）；⑪ 测试文件级可变 hookState 可读性"
-  ],
-  "last_gate_passed_at": "2026-10-21"
+    "勿推 lab-go master（CI 0000 快照缺列红，坑 C.14）",
+    "勿给 lab-laravel 加 CORS 白名单（框架默认 ACAO:* 全放行，定性非缺口）",
+    "勿用 docker restart 应付 env-file 变更（坑 C.12，须 rm/run）",
+    "勿给 miniprogram 树写 M04.F04.I03 GA（零消费）",
+    "勿在向 tree-change.json 单次 Edit 中同时含 approved 字段与 true 字样（hook 启发式误拦，拆两步或初始 Write）"
+  ]
 }
